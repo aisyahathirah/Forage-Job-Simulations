@@ -1,7 +1,3 @@
-# Forage-Job-Simulator
-A collection of virtual job simulations completed through Forage, documenting practical tasks, technical knowledge, and key takeaways.
-
-
 # Forage Job Simulations
 
 A collection of virtual job simulations completed through Forage, documenting practical experience, technical exercises, and industry-related knowledge gained from working through real-world-inspired scenarios.
