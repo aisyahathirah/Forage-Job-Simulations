@@ -1,35 +1,32 @@
-Task 1: Phishing Awareness Training – HR & Marketing Team
 
-*Objective*
+# Task 1: Phishing Awareness Training – HR & Marketing Team
 
-Develop a phishing awareness training presentation aimed at educating HR and Marketing employees about common phishing attacks, social engineering techniques, and preventive measures.
+## Objective
 
-*Activities Performed*
+To develop a phishing awareness training presentation for the HR and Marketing teams to help employees understand phishing attacks, recognise suspicious emails, and adopt safer online practices.
 
-Introduced phishing concepts and explained how attackers impersonate trusted individuals and organisations to obtain sensitive information.
+## Activities Performed
 
-Developed simulated phishing email examples to demonstrate common warning signs, including suspicious sender addresses, urgency tactics, malicious links, and unexpected requests.
+- Prepared a phishing awareness training presentation covering the fundamentals of phishing attacks and social engineering techniques.
+- Explained how attackers impersonate trusted individuals and organisations to trick employees into revealing sensitive information or performing unsafe actions.
+- Created a simulated phishing email example to demonstrate common warning signs, including suspicious sender addresses, urgency tactics, and suspicious links.
+- Highlighted key phishing indicators such as impersonation, unexpected attachments, credential requests, suspicious links, and unusual wording.
+- Developed practical guidelines to help employees identify and prevent phishing attempts using the "STOP – CHECK – VERIFY" approach.
+- Included workplace-related phishing scenarios relevant to HR and Marketing, such as fake candidate CVs, fraudulent brand collaboration proposals, and urgent document requests impersonating managers.
+- Provided recommendations on how employees can verify suspicious requests, protect their credentials, and report potential phishing attempts.
 
-Identified common phishing techniques such as impersonation, credential harvesting, suspicious attachments, and fraudulent financial requests.
+## Key Cybersecurity Concepts
 
-Prepared practical guidelines to help employees recognise, prevent, and report potential phishing attempts.
+- Phishing and Social Engineering
+- Email Threat Identification
+- Credential Protection
+- Security Awareness Training
+- Human-Factor Cybersecurity Risks
 
-Tailored phishing scenarios to HR and Marketing workflows, including fake candidate CVs, brand collaboration proposals, and urgent requests impersonating managers.
+## Key Takeaways
 
-*Key Cybersecurity Concepts*
+Through this task, I gained a better understanding of how phishing attacks exploit human behaviour and how security awareness training can help reduce these risks. I also developed my ability to communicate cybersecurity concepts in a simple and practical way, making them easier for non-technical employees to understand and apply in their daily work.
 
-Phishing and social engineering
+## Deliverable
 
-Email threat identification
-
-Credential protection
-
-Security awareness and incident reporting
-
-Human-factor cybersecurity risks
-
-*Key Takeaway*
-
-Learned how cybersecurity awareness training can help reduce human-related security risks by equipping employees with the knowledge to identify suspicious communications and respond appropriately.
-
-Deliverable: Phishing Awareness Training Presentation (HR & Marketing Team)
+- Phishing Awareness Training Presentation for HR & Marketing Team.
